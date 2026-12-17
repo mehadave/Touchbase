@@ -28,7 +28,7 @@
 
 | Layer | Technology |
 |-------|-----------|
-| Frontend | React 18, Vite, Tailwind CSS, React Router v6, Zustand |
+| Frontend | React 18, Vite 8, Tailwind CSS, React Router v7, Zustand |
 | Backend | Node.js, Express, Drizzle ORM |
 | Database | PostgreSQL 16 (Supabase managed) |
 | Auth | Supabase Auth (Email/Password + Google OAuth) |
